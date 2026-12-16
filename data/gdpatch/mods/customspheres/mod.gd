@@ -551,10 +551,10 @@ func fallback_to_menu()->void:
 func set_owner_recursive(node:Node, root:Node)->void:
 	for child in node.get_children():
 		child.owner = root;
-		if child.scene_file_path.is_empty() || !child.is_queued_for_deletion():
+		if child.scene_file_path.is_empty():
 			set_owner_recursive(child, root);
 
-## Heavy, HEAVY homework borrowing from;
+
 ## https://github.com/func-godot/func_godot_plugin/blob/main/addons/func_godot/src/import/quake_wad_import_plugin.gd
 ## https://yuraj11.github.io/old-files/half-life-formats.pdf
 ## https://quakewiki.org/wiki/Texture_Wad
